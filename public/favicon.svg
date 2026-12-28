@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <circle cx="32" cy="32" r="32" fill="#164B35" />
+  <text
+    x="32"
+    y="41.5"
+    text-anchor="middle"
+    font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif"
+    font-size="26"
+    font-weight="800"
+    letter-spacing="-0.02em"
+    fill="#000000"
+  >BIZ</text>
+</svg>
